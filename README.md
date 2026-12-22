@@ -1,8 +1,33 @@
-# 🐾 Pawfect — Des câlins pour chaque patte
+<div align="center">
 
-> Un projet de portfolio **Full Stack** : React + TypeScript + Express + PostgreSQL.
->
-> Trouver un pet-sitter, envoyer une demande de garde, discuter avec lui et laisser un avis à la fin.
+# 🐾 Pawfect
+
+**Connecter les propriétaires d’animaux et les pet-sitters.**
+
+Plateforme full stack · React · TypeScript · Express · PostgreSQL · Docker
+
+[Parcours fonctionnel](#-fonctionnalités) · [Démarrage](#-démarrer-sur-windows-powershell) · [Architecture](#-architecture) · [API](#-aperçu-de-lapi)
+
+</div>
+
+---
+
+## En bref
+
+Pawfect est un prototype de marketplace de garde d’animaux, conçu pour illustrer un parcours complet de la recherche d’un profil jusqu’à la réservation, la messagerie et l’avis final.
+
+**Points techniques :** séparation frontend/backend, authentification par cookies HTTP-only, contrôle des droits côté API, requêtes SQL paramétrées, calcul serveur des tarifs et règles métier de réservation.
+
+```mermaid
+flowchart LR
+    A[React / TypeScript] -->|API HTTP| B[Express]
+    B --> C[Authentification et droits]
+    B --> D[Règles de réservation]
+    C --> E[(PostgreSQL)]
+    D --> E
+```
+
+Le dépôt propose un environnement local et des comptes fictifs de démonstration ; il ne s’agit pas d’un service commercial en production.
 
 ## ✨ Fonctionnalités
 
@@ -122,4 +147,4 @@ Voir [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ---
 
-Construit avec beaucoup d'amour pour les animaux 🧡
+**Portfolio technique · [Chaimae Baraki / ZulemaX](https://github.com/ZulemaX)**
